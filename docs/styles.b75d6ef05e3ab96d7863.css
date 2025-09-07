@@ -1,0 +1,15 @@
+#containerSmile {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap; 
+  align-items: center;
+}
+
+#containerSmile img {
+  width: 100px;
+  height: 100px;
+}
+
+
+
+/*# sourceMappingURL=styles.b75d6ef05e3ab96d7863.css.map*/

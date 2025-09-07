@@ -1,0 +1,20 @@
+/*!*****************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!./src/index.css ***!
+  \*****************************************************************/
+#containerSmile {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap; 
+  align-items: center;
+}
+
+#containerSmile img {
+  width: 100px;
+  height: 100px;
+}
+
+button {
+    background-color: rgb(118, 181, 181);
+}
+
+/*# sourceMappingURL=styles.510c576c148ee716e9b2.css.map*/
